@@ -1,15 +1,15 @@
 {
   "main": {
     "name": "Saqib Saud",
-    "occupation": "Software Engineer at NetPay",
-    "description": "Full Stack Developer by Day,Project Manager by Evening at H2M Design && Freelancer by Night.",
+    "occupation": "Software Engineer at LearnTube.Ai",
+    "description": "Passionate Full-Stack Developer skilled in dynamic problem-solving and collaborative teamwork. Eager to apply diverse tech skills for innovative solutions and elevate application development across various stacks. I am committed to staying on industry trends, contributing to cutting-edge projects, and delivering high-quality software solutions.",
     "image": "IG-saqib_saud.jpg",
-    "bio": "My name is Saqib, I'm a Full Stack Developer. Currently I'm working at NetPay",
+    "bio": "My name is Saqib, I'm a Full Stack Developer. Currently I'm working at LearnTube.Ai",
     "contactmessage": "Get in touch with me to receive further details, get coached or anything else.",
     "email": "saqibsaudc@gmail.com",
     "phone": "+91 7200783219",
     "address": {
-      "street": "Muslimpur",
+      "street": "Fort",
       "city": "Vaniyambadi",
       "state": "Tamilnadu",
       "zip": "635751"
@@ -34,7 +34,7 @@
       },
       {
         "name": "github",
-        "url": "https://github.com/saqibsaud",
+        "url": "https://gitlab.com/saqib-cn",
         "className": "fa fa-github"
       }
     ]
@@ -57,16 +57,22 @@
     ],
     "work": [
       {
-        "company": "NetPay Limited",
+        "company": "LearnTube.Ai",
         "title": "Software Engineer",
-        "years": "August 2020 - Present",
-        "description": "Developing web applications using LAMP stack and VueJS framework with MySQL database and deployment in AWS."
+        "years": "Jan 2022 - Present",
+        "description": "Developing mobile and web applications using React and React native stack with MySQL, MongoDB database and deployment in AWS."
+      },
+      {
+        "company": "NetPay Limited",
+        "title": "Full Stack Developer",
+        "years": "August 2020 - December 2021",
+        "description": "Build web applications using LAMP stack and ReactJS framework with MySQL database and deployment in AWS."
       },
       {
         "company": "Xelpmoc Design & Tech",
         "title": "Full-stack Intern",
         "years": "Dec 2019 - July 2020",
-        "description": "Developed web applications for the client using Python, LAMP stack and Angular framework with MongoDB and MySQL databases in AWS."
+        "description": "x web applications for the client using Python, LAMP stack and Angular framework with MongoDB and MySQL databases in AWS."
       },
       {
         "company": "SYPA TREE",
@@ -78,23 +84,27 @@
     "skills": [
       {
         "name": "HTML5",
-        "level": "80%"
+        "level": "90%"
       },
       {
         "name": "CSS",
-        "level": "80%"
+        "level": "90%"
       },
       {
         "name": "Javascript",
-        "level": "80%"
+        "level": "90%"
       },
       {
         "name": "ReactJs",
-        "level": "70%"
+        "level": "90%"
+      },
+      {
+         "name": "React Native",
+         "level": "90%"
       },
       {
         "name": "NodeJs",
-        "level": "70%"
+        "level": "80%"
       },
       {
         "name": "PHP",
@@ -110,7 +120,7 @@
       },
       {
         "name": "MongoDB",
-        "level": "75%"
+        "level": "80%"
       },
       {
         "name": "MySQL",
@@ -118,12 +128,28 @@
       },
       {
         "name": "AWS",
-        "level": "75%"
+        "level": "85%"
+      },
+      {
+        "name": "Git",
+        "level": "80%"
       }
     ]
   },
   "portfolio": {
     "projects": [
+      {
+        "title": "LearnTube.Ai Mobile App",
+        "category": "LearnTube.Ai is an AI-powered learning platform that offers personalized learning experiences to users. It uses machine learning algorithms to analyze user data and provide customized content recommendations, making it easier for learners to find relevant and engaging educational materials.",
+        "image": "learntube-mobile.png",
+        "url": "https://play.google.com/store/apps/details?id=com.learntube&hl=en_IN"
+      },
+      {
+        "title": "LearnTube.Ai Website",
+        "category": "LearnTube.Ai is an AI-powered learning platform that offers personalized learning experiences to users. It uses machine learning algorithms to analyze user data and provide customized content recommendations, making it easier for learners to find relevant and engaging educational materials.",
+        "image": "learntube.png",
+        "url": "https://learntube.ai/"
+      },
       {
         "title": "The Netflix Clone",
         "category": "Created a netflix clone using reactjs and firebase.",
@@ -151,8 +177,8 @@
       {
         "title": "SYPA JOB",
         "category": "A Job search web application for students and recruiters",
-        "image": "sypa-job.png",
-        "url": "https://www.youtube.com/watch?v=BtJeH_-XYaA"
+        "image": "sypa.png",
+        "url": "https://www.sypatree.com/"
       }
     ]
   },
