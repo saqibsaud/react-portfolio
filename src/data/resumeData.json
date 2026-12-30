@@ -1,0 +1,225 @@
+{
+  "main": {
+    "name": "Saqib Saud",
+    "occupation": "Software Engineer at LearnTube.Ai",
+    "description": "I build web and mobile apps end to end, from React and React Native front ends to the APIs, databases and AWS deployments behind them.",
+    "image": "ssc.jpg",
+    "bio": "I'm a full-stack developer from Tamil Nadu, India. At LearnTube.Ai I built the mobile app from scratch in React Native and released it on Google Play. Before that I worked on e-commerce and e-banking applications at NetPay, and on client web applications at Xelpmoc Design & Tech.",
+    "contactmessage": "Have a project or a role in mind? Send me a message.",
+    "email": "saqibsaudc@gmail.com",
+    "phone": "+91 7200783219",
+    "address": {
+      "city": "Vaniyambadi",
+      "state": "Tamil Nadu"
+    },
+    "website": "https://saqib-saud.netlify.app/",
+    "resumedownload": "SAQIB-SAUD-RESUME.pdf",
+    "social": [
+      {
+        "icon": "facebook",
+        "label": "Facebook",
+        "url": "https://www.facebook.com/SaqibSaud"
+      },
+      {
+        "icon": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://in.linkedin.com/in/saqib-saud"
+      },
+      {
+        "icon": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/saqib_saud/"
+      },
+      {
+        "icon": "github",
+        "label": "GitHub",
+        "url": "https://github.com/saqibsaud"
+      },
+      {
+        "icon": "gitlab",
+        "label": "GitLab",
+        "url": "https://gitlab.com/saqib-cn"
+      }
+    ]
+  },
+  "resume": {
+    "skillmessage": "First, solve the problem. Then, write the code.",
+    "work": [
+      {
+        "company": "LearnTube.Ai",
+        "title": "Software Engineer",
+        "years": "Jan 2022 - Present",
+        "points": [
+          "Built the LearnTube app from scratch in React Native with Redux, Firebase and Razorpay, and released it on Google Play.",
+          "Worked on the LearnTube web app with React, Redux and Tailwind CSS, using GitLab CI/CD and AWS EC2.",
+          "Built the LearnTube Chrome extension in vanilla JavaScript, which recommends courses to people watching YouTube.",
+          "Integrated Firebase push notifications, and Google Analytics for marketing campaigns."
+        ]
+      },
+      {
+        "company": "NetPay Limited",
+        "title": "Full Stack Developer",
+        "years": "Aug 2020 - Dec 2021",
+        "points": [
+          "Built an e-commerce web application with PHP, Laravel, Aimeos and React, using MySQL and AWS EC2.",
+          "Built its core features: authentication, product listings, cart, payments, email campaigns and discounts.",
+          "Developed e-banking web applications for online transactions, e-wallets and salary payments.",
+          "Integrated the Razorpay and PayU payment gateways."
+        ]
+      },
+      {
+        "company": "Xelpmoc Design & Tech",
+        "title": "Full-stack Intern",
+        "years": "Dec 2019 - July 2020",
+        "points": [
+          "Developed client web applications using Python, the LAMP stack and Angular, with MongoDB and MySQL on AWS EC2.",
+          "Developed and managed Laravel REST APIs used by web and mobile apps."
+        ]
+      },
+      {
+        "company": "SYPA TREE",
+        "title": "Project Manager (During master's)",
+        "years": "Nov 2018 - Dec 2019",
+        "points": [
+          "Joined as a software developer and was promoted to project manager.",
+          "Developed applications and managed projects across the Skilled Youth Professionals Association (SYPA)."
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "group": "Languages",
+        "items": [
+          "JavaScript",
+          "PHP",
+          "Python",
+          "HTML",
+          "CSS"
+        ]
+      },
+      {
+        "group": "Front end and mobile",
+        "items": [
+          "React",
+          "React Native",
+          "Redux",
+          "Angular",
+          "Tailwind CSS",
+          "Material UI",
+          "Bootstrap"
+        ]
+      },
+      {
+        "group": "Back end",
+        "items": [
+          "Node.js",
+          "Express",
+          "Laravel",
+          "MySQL",
+          "MongoDB"
+        ]
+      },
+      {
+        "group": "Tools",
+        "items": [
+          "AWS",
+          "Git",
+          "GitLab CI/CD",
+          "Firebase",
+          "Postman"
+        ]
+      }
+    ],
+    "awards": [
+      "Best performance award at CareerNinja, for the LearnTube project",
+      "Star performer award at Xelpmoc Design & Tech, for the Pencil App project",
+      "Winner of a hackathon organized by Upskill by Techzilla and HackerEarth"
+    ],
+    "education": [
+      {
+        "school": "Aalim Muhammed Salegh College of Engineering",
+        "degree": "Master of Computer Applications",
+        "graduated": "May 2020",
+        "description": "Graduated with distinction, CGPA 8.5."
+      },
+      {
+        "school": "Islamiah College",
+        "degree": "B.Sc. Computer Science",
+        "graduated": "May 2018"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "title": "LearnTube.Ai Mobile App",
+      "role": "Built from scratch at LearnTube.Ai",
+      "description": "Android app for an AI-powered learning platform. I built it from scratch in bare React Native, added payments and push notifications, and released it on Google Play.",
+      "tech": [
+        "React Native",
+        "Redux",
+        "Firebase",
+        "Razorpay"
+      ],
+      "image": "learntube-mobile.webp",
+      "url": "https://play.google.com/store/apps/details?id=com.learntube&hl=en_IN"
+    },
+    {
+      "title": "LearnTube.Ai Web App",
+      "role": "Software Engineer at LearnTube.Ai",
+      "description": "Web app for the same learning platform, with automated deployments through GitLab CI/CD.",
+      "tech": [
+        "React",
+        "Redux",
+        "Tailwind CSS",
+        "Xano",
+        "AWS EC2"
+      ],
+      "image": "learntube.webp",
+      "url": "https://learntube.ai/"
+    },
+    {
+      "title": "Netflix Clone",
+      "role": "Personal project",
+      "description": "A Netflix clone made with React and Firebase.",
+      "tech": [
+        "React",
+        "Firebase"
+      ],
+      "image": "netflix.webp",
+      "url": "https://netflix-clone-saqib.web.app/"
+    },
+    {
+      "title": "Pencil App",
+      "role": "Full-stack Intern at Xelpmoc",
+      "description": "Mobile app for buying and reading books. My work on the Pencil project earned a star performer award.",
+      "image": "pencil-app.webp",
+      "url": "https://play.google.com/store/apps/details?id=com.thepencilapp&hl=en_IN"
+    },
+    {
+      "title": "Pencil App for Writers",
+      "role": "Full-stack Intern at Xelpmoc",
+      "description": "Web application where authors write and publish their books online.",
+      "image": "pencil-writer.webp",
+      "url": "https://writer.thepencilapp.com/"
+    },
+    {
+      "title": "SYPA TREE",
+      "role": "SYPA TREE",
+      "description": "A static website for the company's profile.",
+      "image": "sypa-tree.webp",
+      "url": "https://www.sypatree.com/"
+    },
+    {
+      "title": "SYPA Jobs",
+      "role": "SYPA TREE",
+      "description": "A job search web application for students and recruiters.",
+      "image": "sypa-job.webp"
+    }
+  ],
+  "testimonials": [
+    {
+      "text": "Saqib is one of the nice colleagues that I worked. He is having great skills in Full Stack Development. He achieved a lot in less span of time. I will definitely refer him if any company wants a good full stack developer.",
+      "user": "Venkatesh Mogili"
+    }
+  ]
+}
