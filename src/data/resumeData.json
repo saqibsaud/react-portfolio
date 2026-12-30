@@ -192,6 +192,12 @@
       "title": "Pencil App",
       "role": "Full-stack Intern at Xelpmoc",
       "description": "Mobile app for buying and reading books. My work on the Pencil project earned a star performer award.",
+      "tech": [
+        "PHP",
+        "Laravel",
+        "React",
+        "MySQL"
+      ],
       "image": "pencil-app.webp",
       "url": "https://play.google.com/store/apps/details?id=com.thepencilapp&hl=en_IN"
     },
@@ -199,21 +205,27 @@
       "title": "Pencil App for Writers",
       "role": "Full-stack Intern at Xelpmoc",
       "description": "Web application where authors write and publish their books online.",
+      "tech": [
+        "PHP",
+        "Laravel",
+        "React",
+        "MySQL"
+      ],
       "image": "pencil-writer.webp",
       "url": "https://writer.thepencilapp.com/"
     },
     {
       "title": "SYPA TREE",
       "role": "SYPA TREE",
-      "description": "A static website for the company's profile.",
+      "description": "The company's profile website.",
+      "tech": [
+        "PHP",
+        "Laravel",
+        "React",
+        "MySQL"
+      ],
       "image": "sypa-tree.webp",
       "url": "https://www.sypatree.com/"
-    },
-    {
-      "title": "SYPA Jobs",
-      "role": "SYPA TREE",
-      "description": "A job search web application for students and recruiters.",
-      "image": "sypa-job.webp"
     }
   ],
   "testimonials": [
