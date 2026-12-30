@@ -34,8 +34,13 @@
       },
       {
         "name": "github",
-        "url": "https://gitlab.com/saqib-cn",
+        "url": "https://github.com/saqibsaud",
         "className": "fa fa-github"
+      },
+      {
+        "name": "gitlab",
+        "url": "https://gitlab.com/saqib-cn",
+        "className": "fa icon-gitlab"
       }
     ]
   },
@@ -46,7 +51,7 @@
         "school": "Aalim Muhammed Salegh College of Engineering",
         "degree": "Masters in Computer Application",
         "graduated": "May 2020",
-        "description": "Graduated with Distinction && Experienced work culture"
+        "description": "Graduated with Distinction & experienced work culture"
       },
       {
         "school": "Islamiah College",
@@ -60,19 +65,19 @@
         "company": "LearnTube.Ai",
         "title": "Software Engineer",
         "years": "Jan 2022 - Present",
-        "description": "Developing mobile and web applications using React and React native stack with MySQL, MongoDB database and deployment in AWS."
+        "description": "Developing mobile and web applications using React and React Native stack with MySQL, MongoDB database and deployment in AWS."
       },
       {
         "company": "NetPay Limited",
         "title": "Full Stack Developer",
         "years": "August 2020 - December 2021",
-        "description": "Build web applications using LAMP stack and ReactJS framework with MySQL database and deployment in AWS."
+        "description": "Built web applications using LAMP stack and ReactJS framework with MySQL database and deployment in AWS."
       },
       {
         "company": "Xelpmoc Design & Tech",
         "title": "Full-stack Intern",
         "years": "Dec 2019 - July 2020",
-        "description": "x web applications for the client using Python, LAMP stack and Angular framework with MongoDB and MySQL databases in AWS."
+        "description": "Developed web applications for clients using Python, LAMP stack and Angular framework with MongoDB and MySQL databases in AWS."
       },
       {
         "company": "SYPA TREE",
@@ -129,10 +134,6 @@
       {
         "name": "AWS",
         "level": "85%"
-      },
-      {
-        "name": "Git",
-        "level": "80%"
       }
     ]
   },
@@ -141,43 +142,43 @@
       {
         "title": "LearnTube.Ai Mobile App",
         "category": "LearnTube.Ai is an AI-powered learning platform that offers personalized learning experiences to users. It uses machine learning algorithms to analyze user data and provide customized content recommendations, making it easier for learners to find relevant and engaging educational materials.",
-        "image": "learntube-mobile.png",
+        "image": "learntube-mobile.webp",
         "url": "https://play.google.com/store/apps/details?id=com.learntube&hl=en_IN"
       },
       {
         "title": "LearnTube.Ai Website",
         "category": "LearnTube.Ai is an AI-powered learning platform that offers personalized learning experiences to users. It uses machine learning algorithms to analyze user data and provide customized content recommendations, making it easier for learners to find relevant and engaging educational materials.",
-        "image": "learntube.png",
+        "image": "learntube.webp",
         "url": "https://learntube.ai/"
       },
       {
         "title": "The Netflix Clone",
         "category": "Created a netflix clone using reactjs and firebase.",
-        "image": "netflix.png",
+        "image": "netflix.webp",
         "url": "https://netflix-clone-saqib.web.app/"
       },
       {
         "title": "The Pencil App",
         "category": "The Pencil App for buying and reading books through mobile app",
-        "image": "pencil-app.png",
+        "image": "pencil-app.webp",
         "url": "https://play.google.com/store/apps/details?id=com.thepencilapp&hl=en_IN"
       },
       {
         "title": "The Pencil App (writer)",
-        "category": "The Pencil web application for writing books online for authorss",
-        "image": "pencil-writer.png",
+        "category": "The Pencil web application for writing books online for authors",
+        "image": "pencil-writer.webp",
         "url": "https://writer.thepencilapp.com/"
       },
       {
         "title": "SYPA TREE",
         "category": "A static website for company profile",
-        "image": "sypa-tree.png",
+        "image": "sypa-tree.webp",
         "url": "https://www.sypatree.com/"
       },
       {
         "title": "SYPA JOB",
         "category": "A Job search web application for students and recruiters",
-        "image": "sypa.png",
+        "image": "sypa-job.webp",
         "url": "https://www.sypatree.com/"
       }
     ]

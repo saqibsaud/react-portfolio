@@ -1,15 +1,21 @@
 import React, { useState } from 'react';
 
+// The visitor's address goes in the body: a mailto link can't set the sender.
+export const buildMailto = (to, { name, email, subject, message }) => {
+   const body = `${message}\n\nFrom: ${name} <${email}>`.replace(/\r?\n/g, '\r\n');
+   return `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+};
+
 const Contact = ({ data }) => {
-   // const [url, setUrl] = useState('mailto:test@example.com?subject=subject&body=body');
    const [name, setName] = useState('');
    const [subject, setSubject] = useState('');
    const [email, setEmail] = useState('');
    const [message, setMessage] = useState('');
 
-    const handleClick = (e) => {
+    const handleSubmit = (e) => {
        e.preventDefault();
-      window.open(`mailto:${email}?subject=${subject}&body=${name}: ${message}`);
+       if (!data) return;
+       window.location.href = buildMailto(data.email, { name, email, subject, message });
     }
     
 
@@ -35,7 +41,7 @@ const Contact = ({ data }) => {
          <div className="row">
             <div className="eight columns">
 
-               <form id="contactForm" name="contactForm">
+               <form id="contactForm" name="contactForm" onSubmit={handleSubmit}>
 					<fieldset>
 
                   <div>
@@ -45,12 +51,12 @@ const Contact = ({ data }) => {
 
                   <div>
 						   <label htmlFor="contactEmail">Email <span className="required">*</span></label>
-						   <input value={email} type="text" size="35" id="contactEmail" name="contactEmail" onChange={e=> setEmail(e.target.value)} required/>
+						   <input value={email} type="email" size="35" id="contactEmail" name="contactEmail" onChange={e=> setEmail(e.target.value)} required/>
                   </div>
 
                   <div>
 						   <label htmlFor="contactSubject">Subject</label>
-						   <input value={subject} type="text" size="35" id="contactSubject" name="contactSubject" onChange={e => setSubject(e.target.value)} required/>
+						   <input value={subject} type="text" size="35" id="contactSubject" name="contactSubject" onChange={e => setSubject(e.target.value)}/>
                   </div>
 
                   <div>
@@ -59,7 +65,7 @@ const Contact = ({ data }) => {
                   </div>
 
                   <div>
-                     <button type='submit' onClick={handleClick} className="submit">Submit</button>
+                     <button type='submit' className="submit">Submit</button>
                      <span id="image-loader">
                         <img alt="" src="images/loader.gif" />
                      </span>

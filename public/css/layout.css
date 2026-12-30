@@ -94,6 +94,16 @@ header .social li {
    margin: 0 15px;
    padding: 0;
 }
+/* The bundled Font Awesome 4.0.3 has no GitLab icon */
+.icon-gitlab {
+   width: 1em;
+   height: 1em;
+   vertical-align: -.125em;
+   background: currentColor;
+   -webkit-mask: url(../images/gitlab.svg) no-repeat center / contain;
+   mask: url(../images/gitlab.svg) no-repeat center / contain;
+}
+
 header .social li a { color: #fff; }
 header .social li a:hover { color: #11ABB0; }
 
